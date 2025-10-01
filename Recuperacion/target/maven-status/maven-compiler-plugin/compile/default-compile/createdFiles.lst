@@ -1,0 +1,8 @@
+LaboratorioPOOordinaria\Recuperacion\Entities\PeliculasEntity.class
+LaboratorioPOOordinaria\Recuperacion\Services\PeliculasServices.class
+LaboratorioPOOordinaria\Recuperacion\Controllers\PeliculasController.class
+LaboratorioPOOordinaria\Recuperacion\Exceptions\ExceptionPeliculaNotFound.class
+LaboratorioPOOordinaria\Recuperacion\ServletInitializer.class
+LaboratorioPOOordinaria\Recuperacion\Models\DTO\PeliculasDTO.class
+LaboratorioPOOordinaria\Recuperacion\RecuperacionApplication.class
+LaboratorioPOOordinaria\Recuperacion\Repositories\PeliculaRepository.class
